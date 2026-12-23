@@ -5,6 +5,8 @@ title: 'SALIVAINSIGHT: A Leakage-Aware and Metadata-Restricted Machine Learning 
   for Auditing Heterogeneous Salivary Biomarker Databases'
 type: software
 version: 1.0.0
+date-released: 2026-12-23
+doi: 10.5281/zenodo.25568528
 authors:
 - family-names: Anuar
   given-names: Ahmad Adlan

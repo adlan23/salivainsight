@@ -26,4 +26,4 @@ The notebook passed static Python syntax checks. Full reproduction requires obta
 
 The author-created source code is made available under the MIT License. The source SalivaDB data are third-party data and are not included; retrieval and reuse are subject to the original source terms. Reference outputs are provided to document the analysis. The original output CSVs retain historical field names and text (including legacy claims about held-out test usage); interpret them according to the methodological qualifications above rather than treating those strings as updated conclusions.
 
-See `CITATION.cff` for the software citation. The associated manuscript is not represented as published. The versioned software release is intended for archiving with Zenodo.
+See `CITATION.cff` for the software citation. The associated manuscript is not represented as published. The software release [v1.0.0](https://github.com/adlan23/salivainsight/releases/tag/v1.0.0) is permanently archived on Zenodo: [10.5281/zenodo.25568528](https://doi.org/10.5281/zenodo.25568528). Cite that version-specific DOI when using the software.
