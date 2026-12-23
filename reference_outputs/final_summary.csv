@@ -1,0 +1,27 @@
+Item,Value
+N_final records,5667
+M_final unique biomarkers,3621
+K_final disease classes,18
+Healthy/control included,True
+Best Fair Model classifier,Soft Voting Ensemble
+Ablation classifier,Logistic Regression L2
+Fold_Change-only ablation included,True
+Missingness-indicator sensitivity included,True
+Low-variance feature filter,True
+Selected probability model,Uncalibrated
+Probability model decision reason,Calibration did not improve both ECE and Log Loss; retain the original nested-CV selected probability model.
+Strict threshold,Cramér's V >= 0.40
+Strict removed metadata,"Sampling_Method, Collection_Method, Analysis_Method, Biomarker_Type, Exosomal/Non-exosomal, Regulation, Collection_site"
+Nested-CV recommended threshold,0.88
+Nested-CV recommended model,Soft Voting Ensemble
+Nested-CV final test Accuracy,0.95326278659612
+Nested-CV final test Macro F1,0.8901218201186839
+Nested-CV final test ROC-AUC,0.9851504478125508
+Nested-CV final test Brier Score,0.08444821334440862
+Nested-CV final test Log Loss,0.20368908331326097
+Nested-CV final test ECE,0.024056697047176452
+Calibrated final Accuracy,0.95326278659612
+Calibrated final Macro F1,0.8897529884640552
+Calibrated final Brier Score,0.07481478429249819
+Calibrated final Log Loss,0.20882449710951992
+Calibrated final ECE,0.03803618017735194

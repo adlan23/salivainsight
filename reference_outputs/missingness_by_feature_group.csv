@@ -1,0 +1,30 @@
+Feature Group,Feature,Missing Count,Missing Percent
+Biological,Fold_Change,4390,77.46603140991706
+Biological,Fold_Change_abs,4390,77.46603140991706
+Biological,Fold_Change_log_abs,4390,77.46603140991706
+Biological,Fold_Change_squared,4390,77.46603140991706
+Biological,Fold_Change_direction,4390,77.46603140991706
+Biological,Fold_Change_log2,4688,82.72454561496383
+Biological,Fold_Change_abs_log2,4688,82.72454561496383
+Biological,Fold_Change_squared_log2,4688,82.72454561496383
+Biological,Fold_Change_direction_ratio,4688,82.72454561496383
+Biological,Fold_Change_bin,4390,77.46603140991706
+Biological,Fold_Change_ratio_bin,4688,82.72454561496383
+Technical Metadata,Sampling_Method,388,6.846656079054174
+Technical Metadata,Collection_Method,1465,25.8514205046762
+Technical Metadata,Analysis_Method,1534,27.06899594141521
+Technical Metadata,Collection_site,10,0.1764602082230457
+Technical Metadata,Regulation,4222,74.5014999117699
+Technical Metadata,Exosomal/Non-exosomal,5214,92.00635256749604
+Technical Metadata,Organism,0,0.0
+Technical Metadata,Biomarker_Type,5047,89.05946709017117
+Missingness Indicators,Fold_Change_missing,0,0.0
+Missingness Indicators,Regulation_missing,0,0.0
+Missingness Indicators,Biomarker_Type_missing,0,0.0
+Missingness Indicators,Exosomal_Non_exosomal_missing,0,0.0
+Identity / Representation,Biomarker,0,0.0
+Identity / Representation,Biomarker_Name,0,0.0
+Identity / Representation,Sequence,120,2.1175224986765486
+Disease Proxy,Disease_Category,0,0.0
+Disease Proxy,Disease_subtype,4698,82.90100582318686
+Study Provenance,Source_Database,0,0.0

@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: If you use this software, please cite this versioned repository and the accompanying
+  manuscript when published.
+title: 'SALIVAINSIGHT: A Leakage-Aware and Metadata-Restricted Machine Learning Framework
+  for Auditing Heterogeneous Salivary Biomarker Databases'
+type: software
+version: 1.0.0
+authors:
+- family-names: Anuar
+  given-names: Ahmad Adlan
+- family-names: Rehman
+  given-names: Tariq
+- family-names: Sheikh
+  given-names: Jahanzeb
+- family-names: Tan
+  given-names: Tian Swee
+  orcid: https://orcid.org/0000-0001-5826-6467
+- family-names: Ramli
+  given-names: Rafizuyaidi
+- family-names: Leong
+  given-names: Kah Meng
+- family-names: Tengku Alang
+  given-names: Tengku Ahmad Iskandar
+- family-names: Harris
+  given-names: Arief Ruhullah A
+- family-names: Lim
+  given-names: Yeou Jiann
+- family-names: Dewan
+  given-names: Raimi
+- family-names: El Salhi
+  given-names: Abdelhamid Errachid
+- family-names: Zainal
+  given-names: Nurin Hadirah
+repository-code: https://github.com/adlan23/salivainsight
+license: MIT
+keywords:
+- salivary biomarkers
+- data quality
+- machine learning
+- metadata
+- reproducibility
+abstract: Computational reproducibility package for auditing metadata dependence and
+  feature boundaries in a heterogeneous salivary biomarker repository. Includes the
+  portable analysis notebook, environment requirements, and selected archived analytical
+  outputs. The source SalivaDB dataset is not redistributed.

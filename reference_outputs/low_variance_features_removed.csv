@@ -1,0 +1,6 @@
+Feature Set,Feature,NonMissing_Unique_Count,Reason
+Original,Organism,1,Unique count <= 1
+Original,Biomarker,1,Unique count <= 1
+Fair,Organism,1,Unique count <= 1
+Missingness_Indicator_Sensitivity,Organism,1,Unique count <= 1
+Strict_Metadata_Restricted,Organism,1,Unique count <= 1

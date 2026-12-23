@@ -1,0 +1,114 @@
+Feature_Text,Mean_Abs_LIME_Weight
+"cat__Analysis_Method_Sample Preparation (ASD and Control pooled sample, HPLC), MS and Protein Identification (nanoLC-MS/MS coupled to a QTOF Micro MS), Criteria for Protein Identification (caffold (proteome Software Inc), Quantitative Analysis of Dysregulated Proteins > 0.00",0.3436883373644394
+cat__Analysis_Method_Whole saliva proteins were analysed after trichloroacetic acid (TCA) precipitation and proteolytic digestion with trypsin by LC-MS/MS. MS-data were analysed and quantified using the Rosetta Elucidator software package. > 0.00,0.32804279762786964
+cat__Analysis_Method_LC-MRM > 0.00,0.3121134439004161
+cat__Analysis_Method_Five saliva samples each from the control and DM groups were pooled separately and subjected to two-dimensional liquid chromatography (2-DLC) and LC-tandem mass spectrometry (LC-MS/MS) analysis > 0.00,0.30007168681077984
+"cat__Analysis_Method_The total protein concentration of whole saliva supernatant was measured by the bicinchoninic acid (BCA) assay (Pierce Chemical, Rockford, IL, USA) with bovine serum albumin used as the standard. > 0.00",0.2584941568188658
+cat__Analysis_Method_SWATH-MS > 0.00,0.23621346162451934
+cat__Analysis_Method_LC-MS/MS + ELISA > 0.00,0.21556552354903985
+cat__Analysis_Method_LC/MS + ProteinLynx GlobalServer version 2.3.5 was used to process all data acquired + ELISA > 0.00,0.21403863562777364
+cat__Analysis_Method_MS > 0.00,0.1864673117471915
+cat__Collection_site_Supernatant Saliva > 0.00,0.18152608348008298
+cat__Analysis_Method_Western blot + LC-MS/MS > 0.00,0.18098965562048522
+"cat__Analysis_Method_method uses three dimensions of peptide fractionation, combining the following steps: preparative IEF using free flow electrophoresis, strong cation exchange step gradient chromatography, and microcapillary reverse-phase liquid chromatography > 0.00",0.18055071590193805
+cat__Analysis_Method_Western blot + LC-MS/MS <= 0.00,0.16921647232124445
+0.00 < cat__Analysis_Method_iTRAQ + LC-MS/MS <= 1.00,0.15410444644636684
+cat__Analysis_Method_MudPIT <= 0.00,0.13615897276584116
+"cat__Analysis_Method_Combined dynamic range compression using hexapeptide beads, strong cation exchange HPLC peptide fractionation, and immobilized metal affinity chromatography prior to mass spectrometry <= 0.00",0.13314088951139388
+"cat__Analysis_Method_method uses three dimensions of peptide fractionation, combining the following steps: preparative IEF using free flow electrophoresis, strong cation exchange step gradient chromatography, and microcapillary reverse-phase liquid chromatography <= 0.00",0.12415119743736099
+num__Fold_Change_squared_log2 <= -0.15,0.1201198261902215
+"cat__Analysis_Method_Combined dynamic range compression using hexapeptide beads, strong cation exchange HPLC peptide fractionation, and immobilized metal affinity chromatography prior to mass spectrometry > 0.00",0.11924434598762804
+cat__Collection_site_Unstimulated Saliva > 0.00,0.10275754553447926
+cat__Fold_Change_ratio_bin_no_major_change <= 0.00,0.10235386089953619
+cat__Analysis_Method_iTRAQ + LC-MS/MS <= 0.00,0.09913713739957847
+cat__Analysis_Method_2-DE + LC-MS/ MS + western blot <= 0.00,0.09393532047579513
+cat__Analysis_Method_Spectrophotometry <= 0.00,0.09041238188659113
+"cat__Analysis_Method_Multiplex; Bio-Plex Proâ„¢ Human Inflammation Panel 37-Plex assay kit with magnetic beads (171AL1001M, Bio-Rad, Hercules, California, USA) and analysed with a Luminex100 system and the accompanying Bio-Plex ManagerTM Software 6.1(Bio-Rad, Hercules, California, USA). <= 0.00",0.08840472915929944
+cat__Analysis_Method_LC/MS + ProteinLynx GlobalServer version 2.3.5 was used to process all data acquired + ELISA <= 0.00,0.08673435453817113
+num__Fold_Change_squared_log2 > -0.15,0.08625081097564269
+cat__Fold_Change_ratio_bin_no_major_change > 0.00,0.08393984771753388
+num__Fold_Change_abs_log2 <= -0.19,0.0822823785957986
+cat__Analysis_Method_ELISA <= 0.00,0.08124675660439487
+cat__Analysis_Method_iTRAQ + ELISA <= 0.00,0.07999411774787878
+cat__Regulation_upregulated <= 0.00,0.07842686127518042
+num__Fold_Change_abs_log2 > -0.19,0.07804048636725176
+cat__Analysis_Method_nanoLC-ESI-QTOF-MS <= 0.00,0.07610659388824909
+num__Fold_Change_log2 <= -0.14,0.07375608595624379
+"cat__Analysis_Method_The total protein concentration of whole saliva supernatant was measured by the bicinchoninic acid (BCA) assay (Pierce Chemical, Rockford, IL, USA) with bovine serum albumin used as the standard. <= 0.00",0.07329470708401511
+cat__Analysis_Method_SWATH-MS <= 0.00,0.07165110058617775
+cat__Analysis_Method_2DE and MS > 0.00,0.07130670211441245
+"cat__Analysis_Method_Samples were analyzed using the MILLIPLEX MAP Human High Sensitivity Cytokine panel from Luminex Corporation (Missouri, USA) Catalog # HSCYTMAG-60SK <= 0.00",0.070383107820019
+cat__Analysis_Method_MS <= 0.00,0.07004708468494428
+cat__Biomarker_Type_Prognostic <= 0.00,0.06870065413034968
+"cat__Analysis_Method_Protein biomarker levels were determined by colorimetric-based enzyme-linked immunosorbent assays (ELISAs), fluorescence-based protein microarrays, and radioimmunoassay (RIA), run according to manufacturer protocols. ELISAs (R&D Systems Inc., Minneapolis, MN, USA) were used for measurement of MMP-8 and -9, calprotectin, and osteoprotegerin (OPG). Detection of the cytokines interleukin (IL)-Î², IL-2, IL-4, IL-5, IL-6, IL-10, and IL-13, tumor necrosis factor (TNF)-Î+-, and interferon (IFN)-Î³ was accomplished with a protein microarray (Whatman Inc., Florham Park, NJ, USA). <= 0.00",0.06774991648422936
+cat__Fold_Change_ratio_bin_strong_down <= 0.00,0.06725678418679674
+cat__Biomarker_Type_Diagnostic/ Prognostic > 0.00,0.06673876395110366
+cat__Exosomal/Non-exosomal_exosomal > 0.00,0.06619358528931024
+cat__Analysis_Method_Multianalyte Profiling (xMAP)/ELISA <= 0.00,0.06566937508497342
+cat__Analysis_Method_MRM-MS <= 0.00,0.06380379571667298
+cat__Analysis_Method_Human Cytokine/ Chemokine Assay <= 0.00,0.06332987888349828
+cat__Fold_Change_bin_slightly_down <= 0.00,0.06176287460425388
+cat__Analysis_Method_Five saliva samples each from the control and DM groups were pooled separately and subjected to two-dimensional liquid chromatography (2-DLC) and LC-tandem mass spectrometry (LC-MS/MS) analysis <= 0.00,0.06134066877892637
+cat__Analysis_Method_LC-MS/MS analysis <= 0.00,0.06130816571332917
+cat__Analysis_Method_ELISA + Nano-HPLC-MS/Msanalyses <= 0.00,0.060760076149757786
+"cat__Analysis_Method_electrospray (LC/MS/MS) mass spectrometry with automatic database analysis (Proteomics International, Perth, Australia). <= 0.00",0.060453387964455076
+cat__Analysis_Method_LC-MS <= 0.00,0.059891865955322296
+cat__Analysis_Method_Whole saliva proteins were analysed after trichloroacetic acid (TCA) precipitation and proteolytic digestion with trypsin by LC-MS/MS. MS-data were analysed and quantified using the Rosetta Elucidator software package. <= 0.00,0.05948958603669558
+"cat__Analysis_Method_Sample Preparation (ASD and Control pooled sample, HPLC), MS and Protein Identification (nanoLC-MS/MS coupled to a QTOF Micro MS), Criteria for Protein Identification (caffold (proteome Software Inc), Quantitative Analysis of Dysregulated Proteins <= 0.00",0.05753372850673774
+cat__Analysis_Method_2-DE + MALDI-TOF/TOF + LC-ESI-MS + nLC-Q-TOF <= 0.00,0.05539478462733047
+cat__Collection_site_Saliva <= 0.00,0.055189921940246
+"cat__Analysis_Method_Two-dimensional PAGE, Computerized comparisons, Spot picking and in-gel digestion (Protein spots of interest were selected based on a fold increase or decrease of â‰¥1.7 and P-value <0.05 or a fold increase or decrease of â‰¥3.0.), Mass spectrometry and data analysis (NanoAcquity UPLC coupled to a Q-TOF API MS), Bioinformatics analysis (STRING and PANTHER v9.0 and DAVID v6.7) <= 0.00",0.05498182532949813
+cat__Analysis_Method_2-DE + MALDI-TOF-TOF MS <= 0.00,0.054600758237684024
+cat__Analysis_Method_ELISA and Immunohistochemistry <= 0.00,0.05285738159789651
+cat__Collection_site_Parotid <= 0.00,0.05088250452354076
+cat__Analysis_Method_2DE and LC-MS/MS <= 0.00,0.05086011196624853
+cat__Analysis_Method_LC-MRM <= 0.00,0.05066201135914871
+cat__Analysis_Method_Western blot <= 0.00,0.048655426690952686
+cat__Analysis_Method_Pooled aliquots were analyzed by liquid chromatography/tandem mass spectrometry to yield lists of major proteins present in the three groups. <= 0.00,0.04765516959619542
+cat__Analysis_Method_EPS method <= 0.00,0.04623130396834075
+cat__Exosomal/Non-exosomal_exosomal <= 0.00,0.04503771033210413
+"cat__Analysis_Method_L-plastin levels in gingival crevicular fluid, saliva and serum were measured using ELISA. Statistical analysis was performed using nonparametric methods. <= 0.00",0.04353120666699661
+cat__Collection_site_Supernatant Saliva <= 0.00,0.04316092492417941
+cat__Analysis_Method_LC-MS/MS + ELISA <= 0.00,0.043027596799531095
+cat__Regulation_Downregulated <= 0.00,0.040428946277093133
+cat__Analysis_Method_ELISA and Luminex Multiplex Assays <= 0.00,0.0402850528421901
+cat__Analysis_Method_LC-MS/MS <= 0.00,0.0400658951744377
+"cat__Analysis_Method_Subjects were asked not to eat, smoke or drink (except water) for an overnight fast prior to collection of saliva samples. Their diets were similar with respect to protein content and uptake of fat and carbohydrates. Socioeconomical status was similar for both groups (survey data). <= 0.00",0.038275473334260415
+cat__Analysis_Method_Multiplex assay <= 0.00,0.03796497372295477
+cat__Analysis_Method_The Human Cytokine/Chemokine Magnetic Bead Pane <= 0.00,0.036262542876019904
+cat__Collection_site_Parotid Saliva <= 0.00,0.03574822801878435
+"cat__Analysis_Method_ELISA kit (human HGF immunoassay, Quantikine; R and D Systems Inc., Minneapolis, MN). <= 0.00",0.035391409681225436
+cat__Analysis_Method_ELISA; AST and ALT levels were analyzed on Roche p-800 modular system using the specific kits provided by the manufacturer. <= 0.00,0.03535252675841005
+cat__Analysis_Method_2D SDS-PAGE + MALDI-TOF or (LC)-MS/MS <= 0.00,0.03467152529776483
+num__Fold_Change_abs > -0.04,0.03236348607160855
+cat__Analysis_Method_qRT-PCR <= 0.00,0.03219360762949414
+cat__Collection_site_Unstimulated Saliva <= 0.00,0.030995822015885084
+cat__Fold_Change_ratio_bin_mild_down <= 0.00,0.02994775655943245
+num__Fold_Change_abs <= -0.04,0.029382748356024103
+cat__Analysis_Method_Chatteriee et al. Method (1975) <= 0.00,0.02906249832009706
+cat__Analysis_Method_2-DE <= 0.00,0.02874817447523288
+cat__Fold_Change_bin_very_down <= 0.00,0.028483216489075418
+cat__Analysis_Method_chemistry analyser and an amylase assay kit <= 0.00,0.027680782606812355
+"cat__Analysis_Method_Two-dimensional electrophoresis, than protein spots were identified by mass spectrometry <= 0.00",0.027299134688093515
+num__Fold_Change <= -0.02,0.026429119325179513
+cat__Analysis_Method_biochemical analysis <= 0.00,0.02587442220929406
+cat__Analysis_Method_2-D gel electrophoresis; LC-MS/MS <= 0.00,0.025809421745481426
+cat__Analysis_Method_Luminex Assay <= 0.00,0.02531366967416179
+cat__Analysis_Method_Western blotting and ELISA <= 0.00,0.02473623520652613
+cat__Analysis_Method_2DE and MS <= 0.00,0.023804566325867964
+cat__Exosomal/Non-exosomal_Non-exosomal <= 0.00,0.021118700249646655
+cat__Fold_Change_ratio_bin_strong_up > 0.00,0.020684146648643785
+cat__Analysis_Method_salivary TNF-Î+- determined by using ELISA technique (Quantikine Human total TNF-A immunoassay kit). <= 0.00,0.020544280014057736
+"cat__Analysis_Method_Sample quantification by SpectraMaxÂ® (Molecular Device, Sunnyvale, California) micro plate reader <= 0.00",0.02019232209466938
+cat__Analysis_Method_Determination of OT was performed using a commercial OT ELISA kit (Assay Design). Concentrations of samples were calculated using MATLAB 7 (MathWorks) <= 0.00,0.018894543716506382
+cat__Analysis_Method_RT-PCR/ELISA <= 0.00,0.018547138680625574
+cat__Analysis_Method_SELDI-TOF) <= 0.00,0.01834799380392376
+cat__Fold_Change_bin_slightly_up <= 0.00,0.01718470561589335
+cat__Fold_Change_bin_very_up > 0.00,0.017029777901404492
+"cat__Analysis_Method_Multiplex Fluorokine MultiAnalyte Profiling systems (Fluorokine MAP) were performed according to R&D systems protocol (R&D systems, Minneapolis, MN, USA). <= 0.00",0.013457714362486148
+num__Fold_Change > -0.02,0.012463698029248819
+cat__Analysis_Method_Quantikine Human EGF Immunoassay <= 0.00,0.011626481385583276
+cat__Biomarker_Type_Diagnostic/Prognostic <= 0.00,0.011302325593146027
+"cat__Analysis_Method_IL-1Î² was measured by flow cytometry -based Luminex technology, with commercially available kits (Milliplex Map Kit MPXHCYTO-60k, Millipore, Billerica, MA, USA) with a detection limit of 0.4 pg/ml. <= 0.00",0.010153553648492748
+cat__Collection_site_Saliva > 0.00,0.007940811036449249
+"cat__Analysis_Method_RP-HPLC-ESI mass spectrometry, Data analysis (Bioworks Browser software provided with the Deca XP instrument or by MagTran 1.0 software.9 XIC strategy), Statistical Analysis (Pearson r was used to evaluate linear correlation between the separate peptides. Hotellings T-squared generalized means test was used for multivariate simultaneous comparison of peptide levels between the ASD group and healthy controls. The Studentâ€™s t test was applied to investigate differences between the separate peptides between groups) <= 0.00",0.007090293273381257

@@ -1,0 +1,19 @@
+Disease_name,Metadata_Feature,Total_Records,Dominant_Metadata_Value,Dominant_Metadata_Count,Dominant_Metadata_Percent,Total_Metadata_Categories_Represented,Confounding_Risk_Assessment
+Dysplastic leukoplakia (LP),Analysis_Method,30,LC-MS/MS + ELISA,30,100.0,1,Extreme risk
+Acute Psychological Stress,Analysis_Method,32,2DE and LC-MS/MS,32,100.0,1,Extreme risk
+Ovarian Cancer ,Analysis_Method,42,Western blotting and ELISA,42,100.0,1,Extreme risk
+Human pregnancy,Analysis_Method,65,SWATH-MS,65,100.0,1,Extreme risk
+Pancreatic Cancer,Analysis_Method,92,2DE and MS,92,100.0,1,Extreme risk
+Alcohol and Tobacco Dependent,Analysis_Method,96,MS,96,100.0,1,Extreme risk
+Liver Cancer,Analysis_Method,133,iTRAQ + ELISA,133,100.0,1,Extreme risk
+Breast Neoplasms,Analysis_Method,175,MS,175,100.0,1,Extreme risk
+"Diabetes Mellitus, Type 2",Analysis_Method,483,Five saliva samples each from the control and DM groups were pooled separately and subjected to two-dimensional liquid chromatography (2-DLC) and LC-tandem mass spectrometry (LC-MS/MS) analysis,441,91.3,9,Extreme risk
+Autism Spectrum Disorder,Analysis_Method,231,"Sample Preparation (ASD and Control pooled sample, HPLC), MS and Protein Identification (nanoLC-MS/MS coupled to a QTOF Micro MS), Criteria for Protein Identification (caffold (proteome Software Inc), Quantitative Analysis of Dysregulated Proteins",197,85.28,6,High risk
+Lung Cancer,Analysis_Method,32,Multiplex assay,27,84.38,2,High risk
+Chronic periodontitis,Analysis_Method,399,Whole saliva proteins were analysed after trichloroacetic acid (TCA) precipitation and proteolytic digestion with trypsin by LC-MS/MS. MS-data were analysed and quantified using the Rosetta Elucidator software package.,336,84.21,18,High risk
+Sjogren's Syndrome,Analysis_Method,383,SWATH-MS,285,74.41,4,High risk
+"Diabetes Mellitus, Type 1",Analysis_Method,35,Missing,25,71.43,5,High risk
+Dental Caries,Analysis_Method,175,"The total protein concentration of whole saliva supernatant was measured by the bicinchoninic acid (BCA) assay (Pierce Chemical, Rockford, IL, USA) with bovine serum albumin used as the standard.",103,58.86,3,Moderate risk
+Healthy,Analysis_Method,2676,Missing,1352,50.52,12,Moderate risk
+Periodontitis,Analysis_Method,185,LC-MS,67,36.22,8,Lower / distributed risk
+Oral Cancer,Analysis_Method,403,"method uses three dimensions of peptide fractionation, combining the following steps: preparative IEF using free flow electrophoresis, strong cation exchange step gradient chromatography, and microcapillary reverse-phase liquid chromatography",136,33.75,21,Lower / distributed risk

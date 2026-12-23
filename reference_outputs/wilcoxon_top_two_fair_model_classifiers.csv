@@ -1,0 +1,2 @@
+Best Model,Second Best Model,Wilcoxon Statistic,p-value,Best Fold Macro F1 Scores,Second Fold Macro F1 Scores,Interpretation
+Soft Voting Ensemble,Gradient Boosting,6.0,0.8125,[0.96931841 0.98455987 0.97121162 0.97929375 0.98494922],[0.97057682 0.98452285 0.97701926 0.96758889 0.98158944],"The difference between the top two Fair Model classifiers was not statistically significant at p < 0.05 based on the Wilcoxon signed-rank test; therefore, model choice should also consider stability, simplicity, and interpretability."
